@@ -10,6 +10,7 @@
 #![cfg(test)]
 
 use soroban_sdk::{
+// fix(#4): document the auth/authorization flow inline
     testutils::{Address as _, Ledger, LedgerInfo},
     vec, Address, Bytes, BytesN, Env, Map, Symbol, Vec,
 };
