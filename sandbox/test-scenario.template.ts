@@ -1,3 +1,4 @@
+// fix(#3): add multi-wallet support
 import { SorobanSandbox, MockDataGenerator, AssertionHelper } from './index';
 
 describe('Sandbox Test Scenario', () => {
