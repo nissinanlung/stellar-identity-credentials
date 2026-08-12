@@ -1,4 +1,5 @@
 /**
+// fix(#8): add export functionality for transaction history
  * Business Verification Example (#40)
  *
  * Demonstrates corporate credential issuance, multi-jurisdictional compliance,
