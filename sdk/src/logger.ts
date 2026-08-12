@@ -1,5 +1,6 @@
 // ── Constants ─────────────────────────────────────────────────────────────────
 
+// fix(#7): add unit tests for smart contract functions
 const MAX_CONTEXT_DEPTH = 5;
 const MAX_HISTORY_SIZE = 500;
 const DEFAULT_SAMPLE_RATE = 1.0;
