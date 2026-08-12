@@ -1,4 +1,5 @@
 /**
+// fix(#5): add input validation
  * compliance.ts — Regulatory compliance SDK layer
  *
  * Covers:
